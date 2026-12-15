@@ -1,19 +1,19 @@
 # Career Studio | Interview Coach
 
-**User manual · Tell Me About Yourself (TMAY) · V2 preview**  
+**User manual · Tell Me About Yourself (TMAY) · V2 public preview**  
 *Build confidence. Own your story.*
 
 ## 1. What this tool helps you do
 
 A strong interview introduction explains who you are, what you bring and why the opportunity makes sense for you. Career Studio helps you build that story, practice it, get structured AI coaching and track your improvement.
 
-You do not need an account for Career Studio. You will need access to an external AI assistant to receive AI-generated feedback. The tool does not automatically send your answer to an AI service.
+Career Studio is free to use and does not require a Career Studio account. You will need access to an external AI assistant to receive AI-generated feedback; that service may require an account or have its own usage limits or fees. You can build and practice your answer without using AI. The tool does not automatically send your answer to an AI service.
 
 ## 2. Get started
 
-Open `career-studio-tmay-v2.html` in a modern browser. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste an answer instead.
+**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste an answer instead.
 
-![Career Studio overview](career-studio-home-preview.png)
+For local use, download `index.html` from the [GitHub repository](https://github.com/coryjburk/intv-tmay) and open it in your browser. The hosted version is recommended because local files can behave differently for microphone permissions, clipboard access and storage.
 
 The navigation includes **Overview**, **Build your answer**, **Practice & feedback**, **My progress**, and **Learn the framework**.
 
@@ -78,7 +78,7 @@ Speech recognition can mishear words and live counts can change as transcription
 
 The expected first line is `SCORE: NN/100`, for example `SCORE: 78/100`. The score field fills automatically when the response contains a recognized score line. If necessary, enter a whole number from 0 to 100 yourself, or leave it blank. Do not invent a score if the AI did not provide one.
 
-The tool stores the answer that was staged when you created the prompt, not later edits. If you revise your answer, create a new prompt before requesting new feedback. Use **Start over** to clear unsaved practice and feedback after confirmation.
+The tool stores the answer that was staged when you created the prompt, not later edits. If you revise your answer, target role or interview track, create a new prompt before requesting new feedback. Use **Start over** to clear unsaved practice and feedback after confirmation.
 
 ## 6. Understand your feedback
 
@@ -99,7 +99,7 @@ Read the feedback before focusing on the number. Choose one or two improvements,
 Select **My progress** to review saved sessions, the latest score and changes from a comparable starting score.
 
 - Filter the chart by rubric version, interview track and AI provider. Use the same rubric, track and AI provider/model for meaningful comparisons; the tool records provider category, so keep track of model changes separately.
-- Expand a saved session to see the answer, feedback, provider and rubric information. Select **Practice again** for another attempt.
+- Expand a saved session to see the answer, feedback, provider and rubric information. Select **Practice again** above the session list for another attempt.
 - Select **Delete session** to remove that session and its chart point. **Clear history** deletes all saved sessions after confirmation.
 - Select **Export history** to download a JSON backup. Select **Import history** to merge a compatible backup; duplicate and invalid entries are skipped.
 
@@ -124,7 +124,7 @@ Avoid sharing confidential employer information, personal identifiers or sensiti
 | Feedback cannot be saved | Create a prompt first and paste a nonempty AI response. Check that any score is a whole number from 0 to 100. |
 | Chart is empty | Save a scored session and check rubric, track and provider filters. |
 | Score changed unexpectedly | Check rubric and provider consistency, and read the feedback. A score is not a definitive assessment. |
-| History is missing | Check the browser/device and import a backup. Original TMAY storage is separate from V2. |
+| History is missing | Check the browser/device and import a backup. Original TMAY storage is separate from V2. The hosted site and a local HTML copy may also have different storage. |
 | Import fails | Use a valid JSON history export no larger than 10 MB; check the import summary. |
 | Storage unavailable | Export your sessions immediately; in-memory history may be lost on reload. |
 
@@ -136,4 +136,4 @@ For career coaches: use the framework as a discussion aid, review AI feedback wi
 
 ---
 
-**Preview note:** Career Studio is a working brand. This manual describes the standalone V2 preview, not the original live university-branded deployment. Microphone behavior and persistent storage on a hosted site remain subject to testing.
+**Preview note:** Career Studio is a working brand. This manual describes the free V2 public preview at [coryjburk.github.io/intv-tmay/](https://coryjburk.github.io/intv-tmay/), not the original university-branded deployment. Live microphone behavior and hosted persistent storage remain subject to testing.

@@ -3,15 +3,17 @@
 **Modern Career Coach · Tell Me About Yourself (TMAY)**  
 *Build confidence. Own your story.*
 
-**Release status:** V2 preview · December 2026
+**Release status:** V2 public preview · December 2026
+
+**[Launch the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** | [User manual](USER_MANUAL.md)
 
 Career Studio is a browser-based interview coaching tool that helps candidates turn their experience into a focused, relevant introduction. It combines a four-part answer framework, a guided script builder, typed or spoken practice, structured feedback from an external AI assistant, and personal progress tracking.
 
-No account, application backend, API key, or build step is required. This preview is intended for individual practice and controlled coaching pilots, not validated hiring assessment.
+Career Studio is free to use. No Career Studio account, application backend, API key, or build step is required. AI feedback requires a separate external AI assistant, which may require an account or have usage limits or fees. Typed practice and the answer builder do not require an AI service. This public preview is for individual practice and coaching, not validated hiring assessment.
 
 ## Quick start
 
-1. Download `career-studio-tmay-v2.html` and open it in a modern browser.
+1. Open the [free live tool](https://coryjburk.github.io/intv-tmay/) in a modern browser. For a local copy, download `index.html` from this repository and open it.
 2. Select **Build my answer** or **Practice now**.
 3. Draft, type, paste, or speak an answer to “Tell me about yourself.”
 4. Create a coaching prompt and submit it to your preferred external AI assistant.
@@ -19,7 +21,7 @@ No account, application backend, API key, or build step is required. This previe
 
 For detailed candidate instructions, see [USER_MANUAL.md](USER_MANUAL.md).
 
-The [original TMAY deployment](https://coryjburk.github.io/tmay/) is separate from this preview. It has not been replaced.
+The [original TMAY deployment](https://coryjburk.github.io/tmay/) is a separate legacy build. This repository hosts the independent V2 public preview.
 
 ## Product features
 
@@ -52,18 +54,22 @@ The preview is a single HTML file with embedded CSS and vanilla JavaScript. The 
 
 ### Local preview
 
-Open the HTML directly for typed practice. Browser storage, clipboard access and microphone permissions can behave differently on local files. Use an HTTPS-hosted preview for realistic browser testing.
+Download and open `index.html` directly for typed practice. Browser storage, clipboard access and microphone permissions can behave differently on local files. Use an HTTPS-hosted preview for realistic browser testing.
 
-### GitHub Pages (proposed release workflow)
+### GitHub Pages deployment
 
-1. Preserve the existing live build and export any history you need to retain.
-2. Confirm rights to reuse and independently brand the original coaching materials and code.
-3. Create a review branch or separate staging repository; place the preview there as `index.html`, alongside this README and user manual.
-4. Configure GitHub Pages for the intended staging source under **Settings > Pages**.
-5. Run the release checklist below against the hosted URL.
-6. Review and approve the changes before merging or replacing the production site.
+- Repository: [coryjburk/intv-tmay](https://github.com/coryjburk/intv-tmay)
+- Entry point: `index.html` in the repository root
+- Public URL: https://coryjburk.github.io/intv-tmay/
 
-Do not overwrite the current live build until feature parity, privacy and browser behavior are accepted. No repository changes or publication are included with this documentation package.
+To maintain the site, edit `index.html` and update `README.md` and `USER_MANUAL.md` together. Check **Settings > Pages** for the configured publishing source; after a change, confirm the Pages deployment completes and test the public URL. Use a review branch for larger changes and preserve a known-good version for rollback. The live URL is the preferred way to use the tool; opening `index.html` locally may affect clipboard, storage or microphone behavior.
+
+```text
+intv-tmay/
+  index.html
+  README.md
+  USER_MANUAL.md
+```
 
 ## Data and persistence
 
@@ -141,17 +147,18 @@ Career Studio is a working brand name, not a trademark-cleared identity. The Mod
 - [ ] Verify chart filters, deletion, and comparable-score change. Chart displays up to the latest 40 matching scored sessions.
 - [ ] Test desktop/mobile layouts, keyboard navigation, screen readers and contrast.
 - [ ] Calibrate AI feedback with human coaches and representative candidates.
-- [ ] Confirm IP ownership, branding rights and privacy language before public release.
+- [ ] Confirm IP ownership, branding rights and privacy language for continued public distribution.
 
-Prior prototype testing covered the main typed workflow, draft generation, prompt creation, feedback saving, chart and import/export using simulated browser storage. Live microphone, hosted persistence, full legacy parity and formal accessibility compliance remain unverified. No automatic AI integration, accounts, institutional reporting or cross-device sync is implemented.
+Prototype testing and a December 2026 recheck of the repository-matched HTML covered draft generation, typed practice, prompt creation, score extraction, feedback saving, chart calculations and duplicate import using simulated browser storage. A Chromium viewport check found no horizontal page overflow at 320, 375, 390, 768 and 1440 pixels. Live microphone, hosted persistence, full legacy parity and formal accessibility compliance remain unverified. No automatic AI integration, accounts, institutional reporting or cross-device sync is implemented.
 
 ## Roadmap
 
-1. Complete feature parity and hosted browser QA.
-2. Pilot with candidates and career coaches; measure time to first feedback, completion, repeat practice and human-reviewed improvement.
-3. Refine the rubric and coaching experience based on evidence.
-4. Evaluate integrated AI, institutional customization and additional career tools only after validation.
+1. Complete hosted browser QA, including microphone recovery, storage, keyboard access and mobile usability.
+2. Reduce external AI handoff friction and add a useful no-AI practice path.
+3. Pilot with candidates and career coaches; measure time to first feedback, completion, repeat practice and human-reviewed improvement using voluntary, privacy-conscious methods.
+4. Refine rubric consistency and accessibility based on evidence.
+5. Keep the core tool free and account-free; consider additional free career resources only after validating this experience.
 
 ## Attribution and release rights
 
-Based on the original TMAY Interview Playbook developed by Cory Burk for the Full-Time MBA Program, David Eccles School of Business, University of Utah. The original README carries a University of Utah copyright notice. This preview does not establish independent ownership or a new license. Confirm applicable permissions before redistribution or commercialization.
+Based on the original TMAY Interview Playbook developed by Cory Burk for the Full-Time MBA Program, David Eccles School of Business, University of Utah. The original README carries a University of Utah copyright notice. This preview does not establish independent ownership or a new license. Confirm applicable permissions for public redistribution. Free access does not itself grant permission to reuse or redistribute the source or coaching materials.
