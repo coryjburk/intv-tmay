@@ -3,36 +3,36 @@
 **Modern Career Coach · Tell Me About Yourself (TMAY)**  
 *Build confidence. Own your story.*
 
-**Release status:** V2 public preview · December 2026
-
+**Release:** V2.2 candidate · December 2026  
 **[Launch the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** | [User manual](USER_MANUAL.md)
 
-Career Studio is a browser-based interview coaching tool that helps candidates turn their experience into a focused, relevant introduction. It combines a four-part answer framework, a guided script builder, typed or spoken practice, structured feedback from an external AI assistant, and personal progress tracking.
+Career Studio is a free, browser-based interview coaching tool for turning experience into a focused, relevant introduction. Build an answer, practice by typing or speaking, review it with a guided checklist, optionally request AI coaching, and track improvement.
 
-Career Studio is free to use. No Career Studio account, application backend, API key, or build step is required. AI feedback requires a separate external AI assistant, which may require an account or have usage limits or fees. Typed practice and the answer builder do not require an AI service. This public preview is for individual practice and coaching, not validated hiring assessment.
+No Career Studio account, subscription, application backend, API key or build step is required. Self-review does not require an AI service. Optional AI feedback uses an external assistant that may require an account, have usage limits or charge fees. This tool is for practice and coaching, not hiring assessment.
 
 ## Quick start
 
-1. Open the [free live tool](https://coryjburk.github.io/intv-tmay/) in a modern browser. For a local copy, download `index.html` from this repository and open it.
+1. Open the [hosted tool](https://coryjburk.github.io/intv-tmay/). For a local copy, download `index.html` and open it in a modern browser.
 2. Select **Build my answer** or **Practice now**.
-3. Draft, type, paste, or speak an answer to “Tell me about yourself.”
-4. Create a coaching prompt and submit it to your preferred external AI assistant.
-5. Paste the response back, optionally record the score, and review **My progress**.
+3. Draft, type, paste or speak your introduction.
+4. Select **Check my answer** to complete the free self-review, or **Create AI coaching prompt** to request optional external AI feedback.
+5. Save your self-review or paste and save the AI response. Review **My progress** and practice again.
 
-For detailed candidate instructions, see [USER_MANUAL.md](USER_MANUAL.md).
+The [original university-branded deployment](https://coryjburk.github.io/tmay/) is a separate legacy build. This repository hosts the independent Career Studio version. The V2.2 candidate becomes live only after the updated files are deployed.
 
-The [original TMAY deployment](https://coryjburk.github.io/tmay/) is a separate legacy build. This repository hosts the independent V2 public preview.
-
-## Product features
+## Features
 
 | Area | Capability |
 |---|---|
-| Overview | Action-first onboarding, practice shortcuts, session summary |
+| Overview | Free-use messaging, action-first onboarding, practice shortcuts, session summary |
 | Build your answer | Four guided fields, optional target role, live draft, word count and estimated duration, local draft persistence |
-| Practice & feedback | Typed/pasted answers or browser speech recognition; word count, potential fillers, measured duration and pace when available |
-| AI coaching | Versioned prompt, target-role context, external assistant shortcuts, staged answer snapshot, score extraction and optional provider label |
-| My progress | Saved transcripts and feedback, SVG score chart, rubric/track/provider filters, comparable-score change, JSON import/export |
-| Learn the framework | Four scoring dimensions, four example career scenarios, delivery guidance |
+| Practice | Typed/pasted answers or browser speech recognition; word count, potential fillers, measured duration and pace when available |
+| Self-review | Five-point checklist with actionable tips; save reflections without an AI score |
+| Optional AI coaching | Versioned prompt, target-role context, stale-snapshot warnings, external assistant shortcuts, score extraction, provider and optional model labels |
+| Feedback | Recognized score breakdown, strengths, improvements, power move and delivery notes shown as readable sections; original response retained |
+| My progress | Saved sessions, SVG score chart, rubric/track/provider/model filters, comparable-score change, reuse previous answers, JSON import/export |
+| Learn the framework | Four scoring dimensions, ten example career scenarios, delivery guidance |
+| About & privacy | Data handling, attribution, user manual and public issue tracker |
 
 ## Coaching methodology
 
@@ -44,45 +44,46 @@ The [original TMAY deployment](https://coryjburk.github.io/tmay/) is a separate 
 | Future alignment | 30 |
 | **Total** | **100** |
 
-Rubric version: `TMAY-rubric-v2.0`. Gratitude is optional, qualitative outcomes are accepted, and the AI is instructed not to invent achievements or infer posture or vocal confidence. The prompt no longer anchors first attempts to a predetermined score range. Delivery metrics are unscored: target 60-90 seconds and 130-150 words per minute. Potential filler matches are context-insensitive and should be reviewed, not treated as errors.
+Rubric version: `TMAY-rubric-v2.0` (unchanged from V2). Gratitude is optional, qualitative outcomes are accepted, and the AI is instructed not to invent achievements or infer posture or vocal confidence. Delivery is unscored: target 60-90 seconds and 130-150 words per minute. Potential filler matches are context-insensitive and should be reviewed, not treated as errors.
 
-AI-generated scores are coaching indicators, not validated measures of hiring readiness. Compare only similar answers using the same rubric, track, and provider/model where possible. The current provider field records a provider category, not a separate model identifier.
+The five self-review statements are reflection prompts, not a validated score. Self-review sessions are saved with a null score and excluded from the AI chart. AI scores are coaching indicators, not validated measures of readiness or employability. Compare similar answers using the same rubric, track, target role, provider and model. Model names are optional user-entered labels, not verified identifiers. Unknown models may differ even when the provider is the same.
 
 ## Architecture and deployment
 
-The preview is a single HTML file with embedded CSS and vanilla JavaScript. The chart uses native SVG; no Chart.js CDN or external JavaScript dependency is required. External AI services and browser speech recognition are separate services and may require internet access.
+Single HTML file with embedded CSS, vanilla JavaScript, native SVG charts and embedded SVG favicon. No external JavaScript dependencies. Browser speech recognition and external AI services may require internet access. The application does not automatically submit prompts to an AI service.
 
-### Local preview
-
-Download and open `index.html` directly for typed practice. Browser storage, clipboard access and microphone permissions can behave differently on local files. Use an HTTPS-hosted preview for realistic browser testing.
-
-### GitHub Pages deployment
-
-- Repository: [coryjburk/intv-tmay](https://github.com/coryjburk/intv-tmay)
-- Entry point: `index.html` in the repository root
-- Public URL: https://coryjburk.github.io/intv-tmay/
-
-To maintain the site, edit `index.html` and update `README.md` and `USER_MANUAL.md` together. Check **Settings > Pages** for the configured publishing source; after a change, confirm the Pages deployment completes and test the public URL. Use a review branch for larger changes and preserve a known-good version for rollback. The live URL is the preferred way to use the tool; opening `index.html` locally may affect clipboard, storage or microphone behavior.
+### Repository layout
 
 ```text
 intv-tmay/
-  index.html
-  README.md
-  USER_MANUAL.md
+├── index.html
+├── README.md
+└── USER_MANUAL.md
 ```
+
+### Deploy to GitHub Pages
+
+1. Export existing history and preserve a copy of the current files or commit.
+2. Confirm permission to reuse and independently brand the original materials.
+3. Replace `index.html`, `README.md` and `USER_MANUAL.md` in [coryjburk/intv-tmay](https://github.com/coryjburk/intv-tmay). Prefer a review branch for larger changes.
+4. Confirm **Settings > Pages** is configured for the intended branch and root directory. Wait for the Pages deployment to complete.
+5. Open https://coryjburk.github.io/intv-tmay/ and verify the header says **V2.2**. Refresh if an older version is cached.
+6. Run the hosted release checklist below. Roll back to the previous commit if a critical issue appears.
+
+Opening `index.html` locally is useful for typed practice. Microphone, clipboard and storage behavior can differ on local files. Use the hosted HTTPS version for final verification.
 
 ## Data and persistence
 
-The V2 preview uses two localStorage keys:
+V2.2 retains the V2 localStorage keys so existing sessions and drafts on the same origin can be loaded:
 
-- `career-studio-tmay-v2-draft`: object containing `role`, `hook`, `headline`, `reel`, `future`.
-- `career-studio-tmay-v2-history`: array of full practice records, newest first.
+- `career-studio-tmay-v2-draft`: `role`, `hook`, `headline`, `reel`, `future`.
+- `career-studio-tmay-v2-history`: full practice records, newest first.
 
-Each saved record contains `dateISO`, `track`, `target`, `transcript`, `feedback`, `score` (integer 0-100 or null), `provider`, `rubricVersion`, `duration`, `wpm`, `fillers`, `wordCount`, and `measured`.
+Records contain `dateISO`, `track`, `target`, `transcript`, `feedback`, `score` (integer 0-100 or null), `provider`, `model` (optional string), `kind` (`ai` or `self`), `rubricVersion`, `duration`, `wpm`, `fillers`, `wordCount`, and `measured`. Older records without `kind` are treated as AI sessions and missing model names become unspecified. Self-review stores a textual checklist summary, not a numerical AI score.
 
-The prompt freezes a snapshot of the answer and metrics at creation time. Editing the answer later does not change that snapshot; generate a new prompt to evaluate the revised answer. Feedback is stored with the staged snapshot.
+AI prompt creation freezes a snapshot. Changing the answer, role or track displays a warning; regenerate to evaluate the revised version. Saving feedback still attaches to the staged snapshot. Self-review saves the current answer and checklist.
 
-History exports use the following structure:
+History exports retain the V2 bundle format:
 
 ```json
 {
@@ -93,37 +94,41 @@ History exports use the following structure:
 }
 ```
 
-Import accepts a history bundle or a plain array, rejects files above 10 MB, validates required transcript, feedback, date and score fields, normalizes records, and skips duplicates based on date, transcript and score. Invalid records are skipped with a summary. Imported content is rendered as text rather than HTML.
+Import accepts bundles or plain arrays, rejects files over 10 MB, validates transcript, feedback, date and score fields, normalizes records, and skips duplicates by date, transcript, score and session kind. Invalid records are skipped with a summary. Feedback is rendered as text, not executable HTML. Recognized headings are grouped into sections; the full original response is always available.
 
-### Legacy compatibility
+### Compatibility and storage limitations
 
-Original TMAY full-history exports can be imported when records satisfy the V2 validation rules. Legacy rubric versions remain distinct; missing provider labels become `Unspecified`. Legacy standalone `scoreLog` points are not migrated. V2 uses one history store, so deleting a session also removes its chart point; the original separate chart-only clear is not present. The V2 storage keys do not automatically read the original keys. Preserve original exports before migrating.
+Existing V2 history is designed to remain compatible; back up before upgrading. Original TMAY full-history exports can be imported if valid. Legacy standalone `scoreLog` points are not migrated. V2.2 uses one history store, so deleting a session also removes its chart point. The original separate chart-only clear is not present. History does not automatically migrate between browsers or sites. GitHub Pages projects on the same hostname share an origin, but the original build uses different storage keys.
 
-If browser storage fails, history remains in memory for the current page session; export it before closing or reloading. Drafts are not included in the history export.
+If storage fails, changes may remain in memory only. Export immediately before reloading. A failed deletion may leave previously stored data intact; clear the site's browser data if necessary. Drafts are not included in history exports. The chart displays up to the latest 40 matching scored sessions. Lines group sessions by rubric, track, provider, model label and normalized target role; unknown providers are not connected. Unnamed models may still differ.
 
-## Privacy and security
+## Privacy and responsible use
 
-- The application has no own backend, account system, or analytics integration. It does not save audio recordings.
-- Browser speech recognition may transmit audio to the browser vendor for transcription. Typed practice avoids microphone transcription.
-- Copying a prompt into ChatGPT, Claude, Gemini or another AI service shares its contents with that service under its own policies. Review and remove sensitive details first.
-- Drafts and saved history are stored in the current browser when storage is available. They are not encrypted by the application and are not synchronized across devices. Avoid shared devices for confidential practice.
-- JSON exports contain transcripts and feedback; handle them as potentially sensitive files.
+- No application backend, accounts, analytics integration or stored audio recordings.
+- Speech recognition may transmit audio to the browser vendor. Typed practice and self-review avoid that service.
+- External AI assistants receive whatever the user pastes into them, subject to their policies and usage limits.
+- Drafts and history are stored in the browser when available, without application-level encryption or cross-device sync.
+- Exports may contain sensitive career information. Avoid confidential details and protect backup files.
+- Use **Clear draft** and **Clear history** to remove saved data; if storage fails, use browser site-data controls.
+- The [public issue tracker](https://github.com/coryjburk/intv-tmay/issues/new) is for bugs and suggestions only. Never post personal information or interview transcripts there. GitHub may require an account.
 
 ## Maintainer reference
 
-| Change | Search in the HTML |
+| Change | Search in `index.html` |
 |---|---|
-| Brand and colors | `<title>`, header/footer text, CSS `:root` |
-| Navigation | `go`, `data-go`, panel IDs |
+| Branding and discoverability | `<title>`, meta tags, canonical link, favicon, header/footer, CSS `:root` |
+| Navigation and focus | `go`, `data-go`, skip link, panel IDs |
 | Builder | `fields`, `draft`, `updateDraft` |
-| Rubric and AI output | `RUBRIC`, `makePrompt` |
-| Speech and metrics | `Speech`, `setMode`, `metrics`, `fillerCount` |
-| Prompt snapshot and saving | `pending`, `generate`, `save` |
-| History and chart | `KEY`, `persist`, `renderProgress`, `renderChart` |
+| Self-review | `reviewItems`, `renderReview`, `save-review` |
+| Speech lifecycle | `startRecognition`, `stopRecording`, `voiceToken`, `voiceSession` |
+| Delivery metrics | `metrics`, `fillerCount` |
+| Rubric and prompt | `RUBRIC`, `makePrompt`, `snapshot`, `stagedWarning` |
+| Feedback formatting | `extractScore`, `parseFeedback`, `showStructured` |
+| Persistence and chart | `KEY`, `persist`, `renderProgress`, `renderChart`, `comparisonKey` |
 | Import validation | `validEntry`, `normalize`, `import-file` |
 | Examples and tracks | `examples`, `tracks`, `colors` |
 
-When changing scoring anchors, increment the rubric version and preserve old records. Keep the framework, builder guidance, prompt and manual consistent. Do not silently compare scores from different rubric versions.
+When changing scoring anchors, increment the rubric version. Keep framework, prompt, builder and documentation consistent. Do not silently compare different rubrics.
 
 ### Brand tokens
 
@@ -135,30 +140,36 @@ When changing scoring anchors, increment the rubric version and preserve old rec
 | Canvas | `#F5F7FA` |
 | White | `#FFFFFF` |
 
-Career Studio is a working brand name, not a trademark-cleared identity. The Modern Career Coach direction uses a light interface, system sans-serif typography, plain language and clear action hierarchy.
+Career Studio is a working brand, not a trademark-cleared identity. The Modern Career Coach style uses a light interface, system sans-serif typography, plain language and clear action hierarchy.
 
-## Release checklist and known limitations
+## Release notes
 
-- [ ] Verify live microphone capture, permission denial, recognition interruptions and stopping on supported browsers; V2 does not implement the original automatic recognition restart after silence.
-- [ ] Verify typed practice, editing invalidates measured timing, and the 60-90 second / 130-150 WPM thresholds.
-- [ ] Verify clipboard fallback and external AI links on HTTPS and local files.
-- [ ] Verify score parsing, optional scores, staged-answer integrity and storage across reloads.
-- [ ] Verify import/export, duplicates, invalid entries, legacy imports and storage failures.
-- [ ] Verify chart filters, deletion, and comparable-score change. Chart displays up to the latest 40 matching scored sessions.
-- [ ] Test desktop/mobile layouts, keyboard navigation, screen readers and contrast.
-- [ ] Calibrate AI feedback with human coaches and representative candidates.
-- [ ] Confirm IP ownership, branding rights and privacy language for continued public distribution.
+**V2.2 candidate (December 2026)**
 
-Prototype testing and a December 2026 recheck of the repository-matched HTML covered draft generation, typed practice, prompt creation, score extraction, feedback saving, chart calculations and duplicate import using simulated browser storage. A Chromium viewport check found no horizontal page overflow at 320, 375, 390, 768 and 1440 pixels. Live microphone, hosted persistence, full legacy parity and formal accessibility compliance remain unverified. No automatic AI integration, accounts, institutional reporting or cross-device sync is implemented.
+- Explicit free-use messaging, optional AI, no-AI self-review with saved reflections.
+- Speech recognition reconnects after unexpected endings, retains recognized text and elapsed session timing, stops on navigation or hidden tab, and ignores stale callbacks. Repeated failed reconnects stop the session; typed fallback remains available.
+- Stale prompt warnings cover answer, track and target role; optional model labels improve score grouping.
+- Structured feedback preview and history, full original response, reuse previous answers, ten example scenarios.
+- Skip link, heading focus, larger navigation/mode controls, metadata, embedded favicon, About & privacy, documentation and feedback links.
+- Existing V2 storage keys and rubric retained; no backend or analytics added.
 
-## Roadmap
+## QA and hosted release checklist
 
-1. Complete hosted browser QA, including microphone recovery, storage, keyboard access and mobile usability.
-2. Reduce external AI handoff friction and add a useful no-AI practice path.
-3. Pilot with candidates and career coaches; measure time to first feedback, completion, repeat practice and human-reviewed improvement using voluntary, privacy-conscious methods.
-4. Refine rubric consistency and accessibility based on evidence.
-5. Keep the core tool free and account-free; consider additional free career resources only after validating this experience.
+Local Chromium checks covered the builder, typed practice, self-review, staged prompt warnings, score parsing, structured feedback, history, chart grouping, export payload, import validation/deduplication, example library, navigation focus and layouts at 320, 375, 390, 768 and 1440 px. Speech recovery, navigation stop, permission failure and stale callback handling were exercised with a mocked speech API. Storage was simulated; export payload was intercepted rather than downloaded to a real device. No runtime errors were observed in those checks.
+
+Before broad promotion, verify:
+
+- [ ] Live microphone permission, pauses, reconnects, stop, tab switching and transcript accuracy in Chrome and Edge; try Safari/Firefox typed fallback.
+- [ ] Clipboard copy and external AI links on hosted HTTPS; use real external AI feedback to validate format and quality.
+- [ ] Existing V2 history and drafts survive deployment and reload; test actual export/import and storage failures.
+- [ ] Keyboard-only navigation, screen readers, contrast and WCAG 2.2 AA conformance. The target is not a compliance certification.
+- [ ] User manual and public issue tracker links work; confirm the intended GitHub Pages deployment and search/social previews.
+- [ ] Review with candidates and career coaches; confirm applicable IP rights and privacy language.
+
+## Roadmap and product principles
+
+Free, account-free, privacy-conscious, AI-agnostic, inclusive, practical and sustainable. Prioritize browser reliability, accessibility, coaching quality and candidate feedback over new infrastructure. Validate time to first useful feedback, completion, repeat practice, human-reviewed improvement and accessibility through voluntary pilots. No automatic AI integration, paid features, mandatory accounts or invasive analytics are planned for this release.
 
 ## Attribution and release rights
 
-Based on the original TMAY Interview Playbook developed by Cory Burk for the Full-Time MBA Program, David Eccles School of Business, University of Utah. The original README carries a University of Utah copyright notice. This preview does not establish independent ownership or a new license. Confirm applicable permissions for public redistribution. Free access does not itself grant permission to reuse or redistribute the source or coaching materials.
+Based on the original TMAY Interview Playbook developed by Cory Burk for the Full-Time MBA Program, David Eccles School of Business, University of Utah. The original README carries a University of Utah copyright notice. This release candidate does not establish independent ownership or a new license. Confirm applicable permissions before public redistribution, even if free.

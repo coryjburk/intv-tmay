@@ -1,86 +1,96 @@
 # Career Studio | Interview Coach
 
-**User manual · Tell Me About Yourself (TMAY) · V2 public preview**  
+**User manual · Tell Me About Yourself (TMAY) · V2.2**  
 *Build confidence. Own your story.*
 
 ## 1. What this tool helps you do
 
-A strong interview introduction explains who you are, what you bring and why the opportunity makes sense for you. Career Studio helps you build that story, practice it, get structured AI coaching and track your improvement.
-
-Career Studio is free to use and does not require a Career Studio account. You will need access to an external AI assistant to receive AI-generated feedback; that service may require an account or have its own usage limits or fees. You can build and practice your answer without using AI. The tool does not automatically send your answer to an AI service.
+Career Studio helps you build a focused interview introduction, practice your delivery, review your answer and track improvement. It is free to use, with no Career Studio account required. You can use the builder, practice metrics and self-review without an AI assistant. Optional AI feedback uses an external service that may require an account, have usage limits or charge fees. The tool does not automatically send your answer to AI.
 
 ## 2. Get started
 
-**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste an answer instead.
+**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. This manual describes V2.2; check the version in the header or footer. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste instead.
 
-For local use, download `index.html` from the [GitHub repository](https://github.com/coryjburk/intv-tmay) and open it in your browser. The hosted version is recommended because local files can behave differently for microphone permissions, clipboard access and storage.
+For local use, download `index.html` from the [GitHub repository](https://github.com/coryjburk/intv-tmay). The hosted version is recommended for microphone, clipboard and storage behavior.
 
-The navigation includes **Overview**, **Build your answer**, **Practice & feedback**, **My progress**, and **Learn the framework**.
+The main navigation includes **Overview**, **Build your answer**, **Practice & feedback**, **My progress** and **Learn the framework**. The footer links to **About & privacy**, the user manual and the public feedback tracker.
 
 Choose **Build my answer** if you want help structuring your introduction. Choose **Practice now** if you already have an answer. You can read the framework and examples at any time.
 
 ## 3. Build your answer
 
-Select **Build your answer**. Enter the target role or company if you know it, then fill in the four guided fields.
+Select **Build your answer**. Enter the target role or company if known, then fill in the four guided fields.
 
 | Part | What to include | Example starter |
 |---|---|---|
 | Opening hook | A natural opening that establishes context | “My background is in operations, where I enjoy solving complex problems.” |
 | Professional headline | Your professional identity and distinctive value | “I'm known for bringing teams together to improve how work gets done.” |
-| Evidence of impact | Two or three relevant accomplishments, with concrete outcomes | “I helped redesign a handoff process that reduced delays.” |
+| Evidence of impact | Two or three relevant accomplishments with concrete outcomes | “I helped redesign a handoff process that reduced delays.” |
 | Why this role? | How your strengths connect to the opportunity | “I'm looking to apply that approach to a larger set of challenges.” |
 
-Use your own truthful experiences. Quantify outcomes when you have reliable numbers; meaningful qualitative results are also valuable. Gratitude is optional.
+Use your own truthful experiences. Quantify outcomes when you have reliable numbers; meaningful qualitative results are valuable too. Gratitude is optional.
 
-The **Live preview** updates as you type. It displays your word count and an estimated speaking duration at 140 words per minute. This estimate is not a measured recording. Aim for 60-90 seconds, roughly 130-225 words depending on pace.
+The **Live preview** updates as you type, showing word count and estimated duration at 140 words per minute. This is not a measured recording. Aim for 60-90 seconds, roughly 130-225 words depending on pace.
 
-Select **Use draft in practice** to move your answer and target role into the practice area. **Copy draft** copies your answer; **Clear draft** resets the builder. Drafts are saved in the browser when storage is available.
+Select **Use draft in practice** to transfer the answer and target role into practice. **Copy draft** copies the text; **Clear draft** resets the builder. Drafts are saved in your browser when storage is available.
 
 ## 4. Practice your interview
 
-Open **Practice & feedback** and select an interview track: General, Career Switcher, Fast Tracker / LDP (leadership development program), or Tech PM (product management). Choose the closest match. Add a target role if available so feedback can address relevance.
+Open **Practice & feedback** and choose the closest interview track: General, Career Switcher, Fast Tracker / LDP (leadership development program), or Tech PM (product management). Add a target role if known.
 
 ### Option A: Type or paste
 
 1. Select **Type or paste**.
-2. Enter your answer in **Your answer**, or use the draft transferred from the builder.
-3. Review word count and potential filler matches. Duration and pace show N/A because you have not recorded a timed answer.
+2. Enter your introduction in **Your answer**, or use your builder draft.
+3. Review word count and potential filler matches. Duration and pace show N/A because the answer is not timed.
 
 ### Option B: Use your microphone
 
 1. Select **Use microphone** and read the privacy notice.
 2. Select **Start speaking** and allow microphone access if prompted. Starting a new recording may replace your current answer after confirmation.
-3. Deliver your introduction naturally. Select **Stop speaking** when finished.
-4. Review the transcript and delivery metrics. If recognition stops unexpectedly, you can start again or switch to typing. If you edit the transcript, measured duration and pace are no longer used.
+3. Speak naturally. The tool attempts to reconnect if speech recognition stops during a pause. Select **Stop speaking** when finished, or cancel while permission is pending.
+4. Review the transcript and delivery metrics. Leaving the practice page or hiding the browser tab stops capture. If recognition disconnects repeatedly or fails, review the captured text or switch to typed practice.
 
-If microphone access is denied or unsupported, switch to **Type or paste**. Do not include confidential information in spoken practice.
-
-### Understand your practice metrics
+Speech recognition can mishear words, miss the final phrase or fail to reconnect. Editing the transcript removes measured duration and pace. Do not include confidential information in spoken practice.
 
 | Metric | Meaning | Target or guidance |
 |---|---|---|
 | Duration | Elapsed time during a measured session | 60-90 seconds |
-| Words | Words in the current transcript | Focus on clarity and relevance |
-| Pace | Words per minute in a measured session | 130-150 WPM |
+| Words | Words in the transcript | Focus on clarity and relevance |
+| Pace | Words per minute during a measured session | 130-150 WPM |
 | Potential fillers | Text matches such as “um,” “like,” or “you know” | Review context; intentional uses may be flagged |
 
-Speech recognition can mishear words and live counts can change as transcription updates. The metrics are practice signals, not a judgment of your speaking ability. Delivery is not part of the numerical coaching score.
+Delivery is not part of the numerical coaching score. The metrics are practice signals, not judgments of speaking ability.
 
-## 5. Get AI coaching
+## 5. Get free self-guided coaching (no AI required)
+
+Select **Check my answer** or scroll to **Quick answer check**. Read your answer and check each statement that is true:
+
+- My opening establishes who I am.
+- My professional headline communicates my value.
+- I provide specific evidence of my accomplishments.
+- I explain why I am interested in this opportunity.
+- My answer is concise and conversational.
+
+Each statement includes a practical suggestion. Use unchecked areas to decide what to revise. The count is a self-reflection indicator, not a grade. Editing the answer or changing the target role or track resets the checklist so it reflects the current answer.
+
+Select **Save self-review & view progress** to save your answer and reflection. You can save even if none of the statements are checked, after confirmation. Self-review sessions appear in your history but do not add a numerical point to the AI score chart. You can repeat this process without opening an external AI assistant.
+
+## 6. Get optional AI coaching
 
 1. Select **Create AI coaching prompt** after entering or recording an answer.
-2. Check the staged-answer summary. This is the answer the feedback will be saved against.
+2. Check the staged-answer summary. If you change the answer, target role or track, create a new prompt to evaluate the updated version. The old prompt still refers to the earlier snapshot.
 3. Select **Copy prompt**. If copying fails, expand **View or manually copy prompt** and copy the text yourself.
-4. Open ChatGPT, Claude, Gemini or another AI assistant. Paste the prompt and submit it there. Review the prompt for sensitive details before sharing.
-5. Copy the AI's full response and return to Career Studio.
-6. In **Save your coaching feedback**, select the AI provider if you know it, paste the response and review the optional score.
+4. Open ChatGPT, Claude, Gemini or another AI assistant. Paste the prompt and submit it there. Remove sensitive details before sharing.
+5. Copy the full response and return to Career Studio.
+6. In **Save your coaching feedback**, choose the AI provider and enter the model name if known. Paste the response and review the optional score and structured preview.
 7. Select **Save feedback & view progress**.
 
-The expected first line is `SCORE: NN/100`, for example `SCORE: 78/100`. The score field fills automatically when the response contains a recognized score line. If necessary, enter a whole number from 0 to 100 yourself, or leave it blank. Do not invent a score if the AI did not provide one.
+The expected score line is `SCORE: NN/100`, for example `SCORE: 78/100`. The score fills automatically when a recognized line is present. You can enter a whole number from 0 to 100 or leave it blank. Do not invent a score. Recognized feedback headings are displayed in separate sections; unusual AI response formats may not be grouped, but the full original response is saved.
 
-The tool stores the answer that was staged when you created the prompt, not later edits. If you revise your answer, target role or interview track, create a new prompt before requesting new feedback. Use **Start over** to clear unsaved practice and feedback after confirmation.
+Use **Start over** to clear unsaved practice and feedback after confirmation. Saving AI feedback attaches it to the staged answer, not later edits.
 
-## 6. Understand your feedback
+## 7. Understand AI feedback
 
 | Dimension | Points | What a strong answer demonstrates |
 |---|---:|---|
@@ -90,50 +100,74 @@ The tool stores the answer that was staged when you created the prompt, not late
 | Future alignment | 30 | A convincing connection to the role or organization |
 | **Total** | **100** | |
 
-The AI is asked to return a score breakdown, strengths, two actionable improvements, one advanced coaching suggestion and unscored delivery notes. It should not invent experience or evaluate posture and vocal confidence from text alone.
+The AI is asked to return a score breakdown, strengths, two actionable improvements, a power move (advanced coaching suggestion) and unscored delivery notes. It should not invent experience or evaluate posture and vocal confidence from text alone.
 
-Read the feedback before focusing on the number. Choose one or two improvements, revise your answer and practice again. AI assistants can be inconsistent, so check advice against your actual experience and the role. Scores are coaching indicators, not validated hiring assessments or predictions of job offers.
+Read the feedback before focusing on the number. Choose one or two improvements, revise and practice again. AI assistants can be inconsistent. Check advice against your actual experience and the role. Scores are coaching indicators, not validated hiring assessments or predictions of job offers.
 
-## 7. Track your progress
+## 8. Track your progress
 
-Select **My progress** to review saved sessions, the latest score and changes from a comparable starting score.
+Select **My progress** to review saved sessions, the latest AI score and changes from a comparable starting score.
 
-- Filter the chart by rubric version, interview track and AI provider. Use the same rubric, track and AI provider/model for meaningful comparisons; the tool records provider category, so keep track of model changes separately.
-- Expand a saved session to see the answer, feedback, provider and rubric information. Select **Practice again** above the session list for another attempt.
-- Select **Delete session** to remove that session and its chart point. **Clear history** deletes all saved sessions after confirmation.
-- Select **Export history** to download a JSON backup. Select **Import history** to merge a compatible backup; duplicate and invalid entries are skipped.
+- Filter the chart by rubric version, track, AI provider and model. Lines connect sessions with matching track, provider, model label and target role within the selected rubric. Comparisons with unnamed models are tentative; model names are entered by you and not verified.
+- Expand a session to see the answer, self-review or AI feedback, and available delivery details. Recognized AI feedback sections appear above the **Full original AI response**. Select **Practice this answer again** to reload that answer and context.
+- **Delete session** removes a session and its chart point, if scored. **Clear history** deletes all saved sessions after confirmation.
+- **Export history** downloads a JSON backup. **Import history** merges a compatible backup and skips duplicates or invalid entries.
 
-History is saved only in the current browser when storage is available. It is not synchronized to other devices. Export before switching browsers, clearing site data or using a new computer. If the tool reports that storage is unavailable, export before closing the page. History exports do not include your unsaved answer or builder draft.
+History is saved only in the current browser when storage is available. It is not synchronized. Export before switching browsers, clearing site data or using a new computer. If storage is unavailable, export immediately before closing. If deletion fails, previously stored data may remain; use browser site-data settings to remove it. History exports do not include your unsaved answer or builder draft.
 
-If you used the original TMAY tool, export your full history there first and import it into this preview. Original standalone chart-only points are not imported. Older rubric scores should not be compared directly with V2 scores.
+Existing Career Studio V2 sessions are intended to remain compatible. If you used the original university-branded TMAY tool, export your full history there and import it into Career Studio. Original standalone chart-only points are not imported. Older rubric scores should not be compared directly with V2 scores.
 
-## 8. Privacy and responsible use
+## 9. Explore examples
 
-Career Studio has no application backend or account system. It does not store audio recordings. Browser speech recognition may send audio to the browser vendor for transcription. External AI assistants receive whatever prompt you paste into them and apply their own privacy policies.
+Select **Learn the framework** to see the four scoring dimensions, delivery guidance and ten illustrative examples:
 
-Avoid sharing confidential employer information, personal identifiers or sensitive interview details. Use anonymized examples where possible. Local browser data and exported JSON files can contain personal career information; protect them, particularly on shared devices.
+| Career scenario | Focus |
+|---|---|
+| General | Transferable professional value |
+| Career Switcher | Connect previous experience to a new field |
+| Fast Tracker / LDP | Learning agility and leadership potential |
+| Tech PM | Technical fluency and customer impact |
+| Student / Recent Graduate | Projects, learning and early experience |
+| Experienced Individual Contributor | Expertise and independent impact |
+| People Manager | Coaching and team execution |
+| Returning to the Workforce | Prior experience and readiness to return |
+| Skilled Trades / Frontline | Safety, quality and practical problem-solving |
+| Executive / Senior Leader | Strategy, leadership and execution |
 
-## 9. Troubleshooting
+Use **Copy example** if you want to study the structure. These are illustrative, not real candidate claims or scripts to memorize. Use your own truthful experience. The example library is independent of the four interview-track labels used in progress tracking.
+
+## 10. Privacy and responsible use
+
+Career Studio has no application backend, account system or analytics integration. It does not store audio recordings. Browser speech recognition may send audio to the browser vendor for transcription. External AI assistants receive whatever prompt you paste into them and apply their own privacy policies.
+
+Avoid confidential employer information, personal identifiers and sensitive interview details. Use anonymized examples where possible. Local browser data and exported JSON files can contain personal career information and are not encrypted by the application. Protect them, especially on shared devices. Use **Clear draft** and **Clear history** to remove saved data.
+
+Open **About & privacy** for more information. Use the public GitHub feedback link only for bugs or feature ideas. Never post your interview answer or personal information in a public issue. GitHub may require an account.
+
+## 11. Troubleshooting
 
 | Problem | What to do |
 |---|---|
-| Microphone unavailable or permission denied | Switch to typed practice. For microphone use, check browser site permissions and try a supported browser on HTTPS. |
-| Recognition stops or misses words | Review the transcript; start a new recording or edit the text. Edited answers have no measured timing. |
-| Copy button does not work | Select and copy the draft or expanded prompt manually. |
-| AI feedback has no score | Ask the AI to follow the requested format, or leave the score blank. |
-| Feedback cannot be saved | Create a prompt first and paste a nonempty AI response. Check that any score is a whole number from 0 to 100. |
-| Chart is empty | Save a scored session and check rubric, track and provider filters. |
-| Score changed unexpectedly | Check rubric and provider consistency, and read the feedback. A score is not a definitive assessment. |
-| History is missing | Check the browser/device and import a backup. Original TMAY storage is separate from V2. The hosted site and a local HTML copy may also have different storage. |
-| Import fails | Use a valid JSON history export no larger than 10 MB; check the import summary. |
-| Storage unavailable | Export your sessions immediately; in-memory history may be lost on reload. |
+| Microphone unavailable or permission denied | Switch to typed practice. Check browser permissions and try a supported browser on HTTPS. |
+| Recognition stops or misses words | The tool attempts reconnection. Review the transcript, restart or edit the text. Edited answers have no measured timing. |
+| Microphone stops when switching tabs | This is intentional for privacy. Return to practice and start again if needed. |
+| Checklist reset | The answer or interview context changed. Review the updated version. |
+| Staged answer warning | Create a new AI prompt for the revised answer, role or track. |
+| Copy button fails | Select and copy the draft or expanded prompt manually. |
+| AI feedback has no score or sections | Ask the AI to follow the requested format, or leave the score blank. The original response is retained. |
+| Feedback cannot be saved | Create a prompt and paste a nonempty response. Check that any score is a whole number from 0 to 100. |
+| Chart is empty | Save an AI-scored session and check filters. Self-review sessions are intentionally not charted. |
+| Score changed unexpectedly | Check rubric, role, track, provider and model; read the feedback rather than relying on the number. |
+| History missing | Check the browser/device and import a backup. Original TMAY storage uses separate keys. |
+| Import fails | Use a valid JSON export no larger than 10 MB; check the import summary. |
+| Storage unavailable | Export immediately; in-memory changes may be lost on reload. |
 
-## 10. A practical coaching routine
+## 12. A practical coaching routine
 
-Before an interview, build an answer for the specific role, practice once to establish a baseline, review the two most useful coaching suggestions, and try again. Aim for a conversational introduction rather than a memorized script. Keep the four parts in mind and leave room for follow-up questions.
+Before an interview, build an answer for the specific role, practice once, review the checklist or optional AI feedback, choose one or two improvements, and try again. Aim for a conversational introduction rather than a memorized script. Keep the four parts in mind and leave room for follow-up questions.
 
-For career coaches: use the framework as a discussion aid, review AI feedback with the candidate, and assess progress with human judgment. Do not use scores for screening or selection.
+For career coaches: use the framework as a discussion aid, review feedback with the candidate and assess progress with human judgment. Do not use scores for screening or selection.
 
 ---
 
-**Preview note:** Career Studio is a working brand. This manual describes the free V2 public preview at [coryjburk.github.io/intv-tmay/](https://coryjburk.github.io/intv-tmay/), not the original university-branded deployment. Live microphone behavior and hosted persistent storage remain subject to testing.
+**Release note:** Career Studio is a working brand. This manual describes the V2.2 release candidate. Actual microphone behavior, hosted storage, browser compatibility and accessibility compliance remain subject to live verification.
