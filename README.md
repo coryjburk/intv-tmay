@@ -3,7 +3,7 @@
 **Modern Career Coach · Tell Me About Yourself (TMAY)**  
 *Build confidence. Own your story.*
 
-**Release:** V2.2 candidate · December 2026  
+**Release:** V2.2.1 candidate · December 2026  
 **[Launch the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** | [User manual](USER_MANUAL.md)
 
 Career Studio is a free, browser-based interview coaching tool for turning experience into a focused, relevant introduction. Build an answer, practice by typing or speaking, review it with a guided checklist, optionally request AI coaching, and track improvement.
@@ -18,7 +18,7 @@ No Career Studio account, subscription, application backend, API key or build st
 4. Select **Check my answer** to complete the free self-review, or **Create AI coaching prompt** to request optional external AI feedback.
 5. Save your self-review or paste and save the AI response. Review **My progress** and practice again.
 
-The [original university-branded deployment](https://coryjburk.github.io/tmay/) is a separate legacy build. This repository hosts the independent Career Studio version. The V2.2 candidate becomes live only after the updated files are deployed.
+Career Studio is an independent project created by Cory Burk. The V2.2.1 candidate becomes live only after the updated files are deployed.
 
 ## Features
 
@@ -64,10 +64,10 @@ intv-tmay/
 ### Deploy to GitHub Pages
 
 1. Export existing history and preserve a copy of the current files or commit.
-2. Confirm permission to reuse and independently brand the original materials.
+2. Confirm applicable release rights and review the current privacy disclosures.
 3. Replace `index.html`, `README.md` and `USER_MANUAL.md` in [coryjburk/intv-tmay](https://github.com/coryjburk/intv-tmay). Prefer a review branch for larger changes.
 4. Confirm **Settings > Pages** is configured for the intended branch and root directory. Wait for the Pages deployment to complete.
-5. Open https://coryjburk.github.io/intv-tmay/ and verify the header says **V2.2**. Refresh if an older version is cached.
+5. Open https://coryjburk.github.io/intv-tmay/ and verify the header says **V2.2.1**. Refresh if an older version is cached.
 6. Run the hosted release checklist below. Roll back to the previous commit if a critical issue appears.
 
 Opening `index.html` locally is useful for typed practice. Microphone, clipboard and storage behavior can differ on local files. Use the hosted HTTPS version for final verification.
@@ -98,7 +98,7 @@ Import accepts bundles or plain arrays, rejects files over 10 MB, validates tran
 
 ### Compatibility and storage limitations
 
-Existing V2 history is designed to remain compatible; back up before upgrading. Original TMAY full-history exports can be imported if valid. Legacy standalone `scoreLog` points are not migrated. V2.2 uses one history store, so deleting a session also removes its chart point. The original separate chart-only clear is not present. History does not automatically migrate between browsers or sites. GitHub Pages projects on the same hostname share an origin, but the original build uses different storage keys.
+Existing V2 history is designed to remain compatible; back up before upgrading. Compatible older full-history exports can be imported if valid. Legacy standalone `scoreLog` points are not migrated. Career Studio uses one history store, so deleting a session also removes its chart point. History does not automatically migrate between browsers or sites. GitHub Pages projects on the same hostname share an origin; other applications may use different storage keys.
 
 If storage fails, changes may remain in memory only. Export immediately before reloading. A failed deletion may leave previously stored data intact; clear the site's browser data if necessary. Drafts are not included in history exports. The chart displays up to the latest 40 matching scored sessions. Lines group sessions by rubric, track, provider, model label and normalized target role; unknown providers are not connected. Unnamed models may still differ.
 
@@ -140,9 +140,13 @@ When changing scoring anchors, increment the rubric version. Keep framework, pro
 | Canvas | `#F5F7FA` |
 | White | `#FFFFFF` |
 
-Career Studio is a working brand, not a trademark-cleared identity. The Modern Career Coach style uses a light interface, system sans-serif typography, plain language and clear action hierarchy.
+Career Studio is the independent master brand; trademark clearance has not been verified. The Modern Career Coach style uses a light interface, system sans-serif typography, plain language and clear action hierarchy.
 
 ## Release notes
+
+**V2.2.1 candidate (December 2026)**
+
+- Independent branding and creator attribution across the application and documentation. No coaching, rubric or storage changes.
 
 **V2.2 candidate (December 2026)**
 
@@ -170,6 +174,6 @@ Before broad promotion, verify:
 
 Free, account-free, privacy-conscious, AI-agnostic, inclusive, practical and sustainable. Prioritize browser reliability, accessibility, coaching quality and candidate feedback over new infrastructure. Validate time to first useful feedback, completion, repeat practice, human-reviewed improvement and accessibility through voluntary pilots. No automatic AI integration, paid features, mandatory accounts or invasive analytics are planned for this release.
 
-## Attribution and release rights
+## Creator and copyright
 
-Based on the original TMAY Interview Playbook developed by Cory Burk for the Full-Time MBA Program, David Eccles School of Business, University of Utah. The original README carries a University of Utah copyright notice. This release candidate does not establish independent ownership or a new license. Confirm applicable permissions before public redistribution, even if free.
+Career Studio is an independent project created by Cory Burk. © 2026 Cory Burk. Free access to the hosted tool does not itself grant permission to redistribute or relicense its source code. No new source-code license is granted by this release.

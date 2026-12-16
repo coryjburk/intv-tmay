@@ -1,6 +1,6 @@
 # Career Studio | Interview Coach
 
-**User manual · Tell Me About Yourself (TMAY) · V2.2**  
+**User manual · Tell Me About Yourself (TMAY) · V2.2.1**  
 *Build confidence. Own your story.*
 
 ## 1. What this tool helps you do
@@ -9,7 +9,7 @@ Career Studio helps you build a focused interview introduction, practice your de
 
 ## 2. Get started
 
-**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. This manual describes V2.2; check the version in the header or footer. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste instead.
+**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. This manual describes V2.2.1; check the version in the header or footer. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste instead.
 
 For local use, download `index.html` from the [GitHub repository](https://github.com/coryjburk/intv-tmay). The hosted version is recommended for microphone, clipboard and storage behavior.
 
@@ -115,7 +115,7 @@ Select **My progress** to review saved sessions, the latest AI score and changes
 
 History is saved only in the current browser when storage is available. It is not synchronized. Export before switching browsers, clearing site data or using a new computer. If storage is unavailable, export immediately before closing. If deletion fails, previously stored data may remain; use browser site-data settings to remove it. History exports do not include your unsaved answer or builder draft.
 
-Existing Career Studio V2 sessions are intended to remain compatible. If you used the original university-branded TMAY tool, export your full history there and import it into Career Studio. Original standalone chart-only points are not imported. Older rubric scores should not be compared directly with V2 scores.
+Existing Career Studio V2 sessions are intended to remain compatible. If you have a compatible older history export, import it into Career Studio. Legacy standalone chart-only points are not imported. Older rubric scores should not be compared directly with V2 scores.
 
 ## 9. Explore examples
 
@@ -158,7 +158,7 @@ Open **About & privacy** for more information. Use the public GitHub feedback li
 | Feedback cannot be saved | Create a prompt and paste a nonempty response. Check that any score is a whole number from 0 to 100. |
 | Chart is empty | Save an AI-scored session and check filters. Self-review sessions are intentionally not charted. |
 | Score changed unexpectedly | Check rubric, role, track, provider and model; read the feedback rather than relying on the number. |
-| History missing | Check the browser/device and import a backup. Original TMAY storage uses separate keys. |
+| History missing | Check the browser/device and import a backup. Other applications may use separate storage keys. |
 | Import fails | Use a valid JSON export no larger than 10 MB; check the import summary. |
 | Storage unavailable | Export immediately; in-memory changes may be lost on reload. |
 
@@ -170,4 +170,4 @@ For career coaches: use the framework as a discussion aid, review feedback with 
 
 ---
 
-**Release note:** Career Studio is a working brand. This manual describes the V2.2 release candidate. Actual microphone behavior, hosted storage, browser compatibility and accessibility compliance remain subject to live verification.
+**Release note:** Career Studio is an independent project created by Cory Burk. © 2026 Cory Burk. This manual describes the V2.2.1 release candidate. Actual microphone behavior, hosted storage, browser compatibility and accessibility compliance remain subject to live verification.
