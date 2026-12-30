@@ -3,7 +3,7 @@
 **Modern Career Coach · Tell Me About Yourself (TMAY)**  
 *Build confidence. Own your story.*
 
-**Release:** V2.2.1 candidate · December 2026  
+**Release:** V2.3 coaching refinement candidate · December 2026  
 **[Launch the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** | [User manual](USER_MANUAL.md)
 
 Career Studio is a free, browser-based interview coaching tool for turning experience into a focused, relevant introduction. Build an answer, practice by typing or speaking, review it with a guided checklist, optionally request AI coaching, and track improvement.
@@ -16,9 +16,9 @@ No Career Studio account, subscription, application backend, API key or build st
 2. Select **Build my answer** or **Practice now**.
 3. Draft, type, paste or speak your introduction.
 4. Select **Check my answer** to complete the free self-review, or **Create AI coaching prompt** to request optional external AI feedback.
-5. Save your self-review or paste and save the AI response. Review **My progress** and practice again.
+5. Save your self-review or paste and save the AI response. Choose **Save & practice again** to refine immediately or **Save & view progress** to review history.
 
-Career Studio is an independent project created by Cory Burk. The V2.2.1 candidate becomes live only after the updated files are deployed.
+Career Studio is an independent project created by Cory Burk. The V2.3 candidate becomes live only after the updated files are deployed. Hosted validation remains required.
 
 ## Features
 
@@ -46,7 +46,7 @@ Career Studio is an independent project created by Cory Burk. The V2.2.1 candida
 
 Rubric version: `TMAY-rubric-v2.0` (unchanged from V2). Gratitude is optional, qualitative outcomes are accepted, and the AI is instructed not to invent achievements or infer posture or vocal confidence. Delivery is unscored: target 60-90 seconds and 130-150 words per minute. Potential filler matches are context-insensitive and should be reviewed, not treated as errors.
 
-The five self-review statements are reflection prompts, not a validated score. Self-review sessions are saved with a null score and excluded from the AI chart. AI scores are coaching indicators, not validated measures of readiness or employability. Compare similar answers using the same rubric, track, target role, provider and model. Model names are optional user-entered labels, not verified identifiers. Unknown models may differ even when the provider is the same.
+The five self-review statements are reflection prompts, not a validated score. Self-review sessions are saved with a null score and excluded from the AI chart. AI scores are coaching indicators, not validated measures of readiness or employability. V2.3 only charts scores that match one valid score line in the pasted response. Legacy unmatched scores remain visible in history but are excluded from chart and latest-score metrics. Compare similar answers using the same rubric, track, target role, provider and model. Model names are optional user-entered labels, not verified identifiers. Unknown models may differ even when the provider is the same.
 
 ## Architecture and deployment
 
@@ -67,7 +67,7 @@ intv-tmay/
 2. Confirm applicable release rights and review the current privacy disclosures.
 3. Replace `index.html`, `README.md` and `USER_MANUAL.md` in [coryjburk/intv-tmay](https://github.com/coryjburk/intv-tmay). Prefer a review branch for larger changes.
 4. Confirm **Settings > Pages** is configured for the intended branch and root directory. Wait for the Pages deployment to complete.
-5. Open https://coryjburk.github.io/intv-tmay/ and verify the header says **V2.2.1**. Refresh if an older version is cached.
+5. Open https://coryjburk.github.io/intv-tmay/ and verify the header says **V2.3 candidate**. Refresh if an older version is cached.
 6. Run the hosted release checklist below. Roll back to the previous commit if a critical issue appears.
 
 Opening `index.html` locally is useful for typed practice. Microphone, clipboard and storage behavior can differ on local files. Use the hosted HTTPS version for final verification.
@@ -81,7 +81,7 @@ V2.2 retains the V2 localStorage keys so existing sessions and drafts on the sam
 
 Records contain `dateISO`, `track`, `target`, `transcript`, `feedback`, `score` (integer 0-100 or null), `provider`, `model` (optional string), `kind` (`ai` or `self`), `rubricVersion`, `duration`, `wpm`, `fillers`, `wordCount`, and `measured`. Older records without `kind` are treated as AI sessions and missing model names become unspecified. Self-review stores a textual checklist summary, not a numerical AI score.
 
-AI prompt creation freezes a snapshot. Changing the answer, role or track displays a warning; regenerate to evaluate the revised version. Saving feedback still attaches to the staged snapshot. Self-review saves the current answer and checklist.
+AI prompt creation freezes a snapshot. Changing the answer, role or track displays a warning; regenerate to evaluate the revised version. Saving feedback still attaches to the staged snapshot, with confirmation if the current answer or context differs. Self-review saves the current answer and checklist.
 
 History exports retain the V2 bundle format:
 
@@ -144,6 +144,14 @@ Career Studio is the independent master brand; trademark clearance has not been 
 
 ## Release notes
 
+**V2.3 coaching refinement candidate (December 2026)**
+
+- Save and practice again directly from self-review or AI feedback; retain the current answer and context, reset the checklist and measured timing, and preserve the saved attempt.
+- Show a single suggested improvement based on the self-review checklist.
+- Visual 60-90 second duration guides in the builder and practice; estimates are clearly distinguished from measured elapsed time.
+- A chart score must match exactly one valid `SCORE: NN/100` line in the saved response. Duplicate, conflicting or malformed lines are not charted. Qualitative feedback remains savable. Legacy unmatched scores are preserved in history but excluded from chart and latest-score metrics. The pasted response and provider are not independently verified.
+- Preserve the V2 storage keys, history format and rubric. See [V2.3 release QA](V2.3_RELEASE_QA.md) for validation and limitations.
+
 **V2.2.1 candidate (December 2026)**
 
 - Independent branding and creator attribution across the application and documentation. No coaching, rubric or storage changes.
@@ -159,7 +167,7 @@ Career Studio is the independent master brand; trademark clearance has not been 
 
 ## QA and hosted release checklist
 
-Local Chromium checks covered the builder, typed practice, self-review, staged prompt warnings, score parsing, structured feedback, history, chart grouping, export payload, import validation/deduplication, example library, navigation focus and layouts at 320, 375, 390, 768 and 1440 px. Speech recovery, navigation stop, permission failure and stale callback handling were exercised with a mocked speech API. Storage was simulated; export payload was intercepted rather than downloaded to a real device. No runtime errors were observed in those checks.
+Prior-release local Chromium checks covered the builder, typed practice, self-review, staged prompt warnings, score parsing, structured feedback, history, chart grouping, export payload, import validation/deduplication, example library, navigation focus and layouts at 320, 375, 390, 768 and 1440 px. Speech recovery, navigation stop, permission failure and stale callback handling were exercised with a mocked speech API. Storage was simulated; export payload was intercepted rather than downloaded to a real device. No runtime errors were observed in those checks.
 
 Before broad promotion, verify:
 

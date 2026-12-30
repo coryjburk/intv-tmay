@@ -1,6 +1,6 @@
 # Career Studio | Interview Coach
 
-**User manual · Tell Me About Yourself (TMAY) · V2.2.1**  
+**User manual · Tell Me About Yourself (TMAY) · V2.3 candidate**  
 *Build confidence. Own your story.*
 
 ## 1. What this tool helps you do
@@ -9,7 +9,7 @@ Career Studio helps you build a focused interview introduction, practice your de
 
 ## 2. Get started
 
-**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. This manual describes V2.2.1; check the version in the header or footer. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste instead.
+**[Open the free Interview Coach](https://coryjburk.github.io/intv-tmay/)** in a modern browser. This manual describes the V2.3 candidate; check the version in the header or footer. No installation is needed. Chrome or Edge are sensible starting points for microphone practice, although speech support varies. You can always type or paste instead.
 
 For local use, download `index.html` from the [GitHub repository](https://github.com/coryjburk/intv-tmay). The hosted version is recommended for microphone, clipboard and storage behavior.
 
@@ -30,7 +30,7 @@ Select **Build your answer**. Enter the target role or company if known, then fi
 
 Use your own truthful experiences. Quantify outcomes when you have reliable numbers; meaningful qualitative results are valuable too. Gratitude is optional.
 
-The **Live preview** updates as you type, showing word count and estimated duration at 140 words per minute. This is not a measured recording. Aim for 60-90 seconds, roughly 130-225 words depending on pace.
+The **Live preview** updates as you type, showing word count and estimated duration at 140 words per minute. This is not a measured recording. The visual duration guide highlights the suggested 60-90 second range. Aim for 60-90 seconds, roughly 130-225 words depending on pace.
 
 Select **Use draft in practice** to transfer the answer and target role into practice. **Copy draft** copies the text; **Clear draft** resets the builder. Drafts are saved in your browser when storage is available.
 
@@ -42,7 +42,7 @@ Open **Practice & feedback** and choose the closest interview track: General, Ca
 
 1. Select **Type or paste**.
 2. Enter your introduction in **Your answer**, or use your builder draft.
-3. Review word count and potential filler matches. Duration and pace show N/A because the answer is not timed.
+3. Review word count and potential filler matches. Measured duration and pace show N/A because the answer is not timed. The visual guide separately shows an estimate at 140 WPM.
 
 ### Option B: Use your microphone
 
@@ -74,7 +74,7 @@ Select **Check my answer** or scroll to **Quick answer check**. Read your answer
 
 Each statement includes a practical suggestion. Use unchecked areas to decide what to revise. The count is a self-reflection indicator, not a grade. Editing the answer or changing the target role or track resets the checklist so it reflects the current answer.
 
-Select **Save self-review & view progress** to save your answer and reflection. You can save even if none of the statements are checked, after confirmation. Self-review sessions appear in your history but do not add a numerical point to the AI score chart. You can repeat this process without opening an external AI assistant.
+The checklist highlights one suggested next improvement. Select **Save & practice again** to save your answer and reflection, retain your current answer and start a fresh review, or **Save & view progress** to open your history. You can save even if none of the statements are checked, after confirmation. Self-review sessions appear in your history but do not add a numerical point to the AI score chart. You can repeat this process without opening an external AI assistant.
 
 ## 6. Get optional AI coaching
 
@@ -84,11 +84,11 @@ Select **Save self-review & view progress** to save your answer and reflection. 
 4. Open ChatGPT, Claude, Gemini or another AI assistant. Paste the prompt and submit it there. Remove sensitive details before sharing.
 5. Copy the full response and return to Career Studio.
 6. In **Save your coaching feedback**, choose the AI provider and enter the model name if known. Paste the response and review the optional score and structured preview.
-7. Select **Save feedback & view progress**.
+7. Select **Save & practice again** to save the staged answer and refine your current answer, or **Save & view progress** to open history.
 
-The expected score line is `SCORE: NN/100`, for example `SCORE: 78/100`. The score fills automatically when a recognized line is present. You can enter a whole number from 0 to 100 or leave it blank. Do not invent a score. Recognized feedback headings are displayed in separate sections; unusual AI response formats may not be grouped, but the full original response is saved.
+The expected score line is `SCORE: NN/100`, for example `SCORE: 78/100`. The read-only score fills automatically only when exactly one valid score line is present. Missing, invalid or duplicate score lines leave the score blank; qualitative feedback can still be saved. The pasted response and provider are not independently verified. Recognized feedback headings are displayed in separate sections; unusual AI response formats may not be grouped, but the full original response is saved.
 
-Use **Start over** to clear unsaved practice and feedback after confirmation. Saving AI feedback attaches it to the staged answer, not later edits.
+Use **Start over** to clear unsaved practice and feedback after confirmation. Saving AI feedback attaches it to the staged answer, not later edits. If your answer or context changed, confirm that you intend to save feedback to the earlier attempt.
 
 ## 7. Understand AI feedback
 
@@ -106,7 +106,7 @@ Read the feedback before focusing on the number. Choose one or two improvements,
 
 ## 8. Track your progress
 
-Select **My progress** to review saved sessions, the latest AI score and changes from a comparable starting score.
+Select **My progress** to review saved sessions, the latest response-matched coaching score and changes from a comparable starting score. Legacy scores that do not match a single valid score line remain in history but are excluded from chart and latest-score metrics.
 
 - Filter the chart by rubric version, track, AI provider and model. Lines connect sessions with matching track, provider, model label and target role within the selected rubric. Comparisons with unnamed models are tentative; model names are entered by you and not verified.
 - Expand a session to see the answer, self-review or AI feedback, and available delivery details. Recognized AI feedback sections appear above the **Full original AI response**. Select **Practice this answer again** to reload that answer and context.
@@ -154,9 +154,9 @@ Open **About & privacy** for more information. Use the public GitHub feedback li
 | Checklist reset | The answer or interview context changed. Review the updated version. |
 | Staged answer warning | Create a new AI prompt for the revised answer, role or track. |
 | Copy button fails | Select and copy the draft or expanded prompt manually. |
-| AI feedback has no score or sections | Ask the AI to follow the requested format, or leave the score blank. The original response is retained. |
-| Feedback cannot be saved | Create a prompt and paste a nonempty response. Check that any score is a whole number from 0 to 100. |
-| Chart is empty | Save an AI-scored session and check filters. Self-review sessions are intentionally not charted. |
+| AI feedback has no score or sections | Ask the AI to follow the requested format, or save the response without a score. The original response is retained. |
+| Feedback cannot be saved | Create a prompt and paste a nonempty response. If the staged answer differs from the current answer, confirm the earlier attempt before saving. |
+| Chart is empty | Save a response with one valid score line and check filters. Self-review and unmatched legacy scores are intentionally not charted. |
 | Score changed unexpectedly | Check rubric, role, track, provider and model; read the feedback rather than relying on the number. |
 | History missing | Check the browser/device and import a backup. Other applications may use separate storage keys. |
 | Import fails | Use a valid JSON export no larger than 10 MB; check the import summary. |
@@ -170,4 +170,4 @@ For career coaches: use the framework as a discussion aid, review feedback with 
 
 ---
 
-**Release note:** Career Studio is an independent project created by Cory Burk. © 2026 Cory Burk. This manual describes the V2.2.1 release candidate. Actual microphone behavior, hosted storage, browser compatibility and accessibility compliance remain subject to live verification.
+**Release note:** Career Studio is an independent project created by Cory Burk. © 2026 Cory Burk. This manual describes the V2.3 coaching refinement candidate. Actual microphone behavior, hosted storage, browser compatibility and accessibility compliance remain subject to live verification.
